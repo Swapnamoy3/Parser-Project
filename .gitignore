@@ -1,0 +1,27 @@
+# Build output
+build/
+.vscode/
+
+# CMake files
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Executables
+*.exe
+*.out
+*.dll
+*.so
+
+# Object files
+*.o
+*.obj
+
+# Other
+.qodo/
+output.text

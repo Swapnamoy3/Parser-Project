@@ -1,0 +1,36 @@
+program -> statement_list
+program -> 
+statement_list -> statement
+statement_list -> statement_list NEWLINE statement
+statement -> assignment_stmt
+statement -> print_stmt
+statement -> for_loop
+statement -> 
+assignment_stmt -> ID ASSIGN expression
+print_stmt -> PRINT LPAREN expression RPAREN
+for_loop -> FOR ID IN iterable COLON  statement_list NEWLINE ENDFOR
+for_loop -> FOR ID IN iterable COLON NEWLINE ENDFOR  
+iterable -> ID                
+iterable -> STRING_LITERAL
+iterable -> list_literal
+expression -> expression PLUS term
+expression -> expression MINUS term
+expression -> term
+term -> term STAR factor
+term -> term SLASH factor
+term -> factor
+factor -> LPAREN expression RPAREN  
+factor -> atom
+atom -> ID
+atom -> literal
+literal -> INT_LITERAL
+literal -> FLOAT_LITERAL
+literal -> STRING_LITERAL
+literal -> bool_literal
+literal -> list_literal
+bool_literal -> TRUE
+bool_literal -> FALSE
+list_literal -> LBRACKET RBRACKET          
+list_literal -> LBRACKET list_elements RBRACKET
+list_elements -> expression               
+list_elements -> list_elements COMMA expression 
